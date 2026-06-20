@@ -92,6 +92,7 @@ pip install openpyxl pandas
 
 | File | Description |
 |---|---|
+| `.git` | Generated output |
 | `duplicates_report.csv` | Generated output |
 | `file_inventory.csv` | Generated output |
 | `organization_plan.csv` | Generated output |
@@ -104,7 +105,7 @@ pip install openpyxl pandas
 
 - **Lines of code**: 377
 - **Functions**: 22
-- **Output files**: 5
+- **Output files**: 6
 
 ---
 
